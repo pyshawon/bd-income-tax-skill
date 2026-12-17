@@ -1,0 +1,20 @@
+[
+  {"category": "own_transfer",            "patterns": ["NPSB-<YOUR_OTHER_ACCOUNT>", "NPSB IN/.*/<YOUR_OTHER_ACCOUNT>"]},
+  {"category": "sanchayapatra",           "patterns": ["SP ISSUANCE"]},
+  {"category": "cash_withdrawal",         "patterns": ["ATM WDL", "ATM CASH WITHDRAWAL", "CASH WITHDRAWAL BY"]},
+  {"category": "mobile_money",            "patterns": ["BKASH", "NAGAD", "ROCKET", "MFS TRANSFER"]},
+  {"category": "credit_card_bill",        "patterns": ["CARD PAYMENT", "CREDIT CARD .*PAYMENT", "CREDIT CARD SI PAYMENT"]},
+  {"category": "transfer_same_bank",      "patterns": ["CT/FT-"]},
+  {"category": "transfer_other_bank",     "patterns": ["NPSB"]},
+  {"category": "medical",                 "patterns": ["HOSPITAL", "PHARMA", "DIAGNOSTIC", "AOUSHADHALAYA", "MEDICAL"]},
+  {"category": "jewellery",               "patterns": ["JEWELL"]},
+  {"category": "electronics",             "patterns": ["STARTECH", "STAR TECH", "PICKABOO", "TELECOM", "GADGET", "EMPORIUM"]},
+  {"category": "travel",                  "patterns": ["HOTEL", "RESORT", "PARADISE", "AIRLINES", "BIMAN", "US-BANGLA"]},
+  {"category": "transport",               "patterns": ["PATHAO", "UBER", "OBHAI", "FUEL", "FILLING STATION"]},
+  {"category": "utilities_phone",         "patterns": ["DPDC", "DESCO", "TITAS", "WASA", "GRAMEENPHONE", "ROBI", "BANGLALINK", "TOPUP"]},
+  {"category": "food_grocery_dining",     "patterns": ["FOODPANDA", "SHWAPNO", "MEENA BAZAR", "UNIMART", "RESTAURANT", "BAKERY", "KFC", "PIZZA", "CAFE"]},
+  {"category": "clothing_household",      "patterns": ["ARONG", "YELLOW", "LOTTO", "BATA", "APEX", "DARAZ", "MALL"]},
+  {"category": "baby_kids",               "patterns": ["BABY", "KIDS", "TOY"]},
+  {"category": "bank_fees_tax",           "patterns": ["CHARGE", "EXCISE", "WTAX", "WITHOLDING", "SMS", "FEE"]},
+  {"category": "card_purchase_unnamed",   "patterns": ["PURCHASE CARD", "POS TXN", "PURCHASE TRANSACTION"]}
+]

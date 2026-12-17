@@ -1,0 +1,24 @@
+# Pitfalls and Lessons
+
+| # | Pitfall | Fix |
+|---|---|---|
+| 1 | Parser silently dropped about 20% of rows on a multi-line statement | Validate the running balance row by row; FIFO-assign amounts and keep an orphan queue |
+| 2 | Telling the taxpayer "13 transfers totalling X" | They couldn't recognise them. List the account number, RRN, merchant and wallet number per row |
+| 3 | Mistyped account digits in a summary (e.g. "ending 1234" vs the real "…4321") | Copy identifiers straight from the parsed data, never retype them |
+| 4 | Decimal amounts in portal fields | The portal strips the dot, so 2980.79 became 2,98,079. Use whole taka, and read values back |
+| 5 | Choosing "Foreign Remittance" for a resident freelancer | Use Software and IT Business → Freelancing (para 21) |
+| 6 | Putting a listed donation into the rebate, or into both rebate and donation | Part-2 donations go only on the Donation page (a deduction) |
+| 7 | Counting the Part-2 donation again as a philanthropy expense | Income shown is already net of it |
+| 8 | Gift rows rejected for a missing receiver TIN | Move gifts to Expenditure → Other Special Expenses with a description |
+| 9 | Imported last-year Sanchayapatra row without an issue date blocked saving | Delete it and Import From NSD again |
+| 10 | Typing by element reference put text into the neighbouring input | Read row values back after typing; fix by coordinates if needed |
+| 11 | Taxpayer typed "OK" + Enter into the browser by accident, which deleted a row and overwrote a description | Blur focus after clicks. After any surprise, diff every field against your notes |
+| 12 | Native `confirm()` dialogs can freeze browser automation | Temporarily stub `window.confirm = () => true` before deletes, then restore it |
+| 13 | Money that left account A on 30 June but reached account B on 1 July | Record it as "money in transit" under Other Deposits |
+| 14 | June salary paid in July | Income-year salary still comes from the certificate; the statement timing doesn't matter |
+| 15 | Spouse balance "4–5 lakh, not sure" | Ask for the exact figure from the app. Never estimate a bank balance |
+| 16 | Taxpayer asked for a business or entity not to be named in the return | Use a neutral, truthful label; never re-introduce the name |
+| 17 | Sonali gateway "not available right now" | Retry in bank hours, or pay an e-challan and record it under Tax Paid with Return |
+| 18 | Long session lost context | Keep a running notes file of facts, answers and decisions |
+| 19 | Over-asking | Batch questions in one table; give a sensible default ("unless you say otherwise I'll assume…") |
+| 20 | Reading old-year rules | Verify every rule against this tax year's sources |

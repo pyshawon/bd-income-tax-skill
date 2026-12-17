@@ -1,0 +1,10 @@
+# Never commit personal tax data to this public repository.
+*.pdf
+*.csv
+*.xlsx
+private/
+personal/
+records/
+__pycache__/
+.DS_Store
+.venv/

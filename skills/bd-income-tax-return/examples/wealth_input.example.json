@@ -1,0 +1,11 @@
+{
+  "opening_net_wealth": 3000000,
+  "income_shown": 1332000,
+  "exempt_income": 1700000,
+  "other_receipts": {"insurance_claim": 50000},
+  "annual_living_expense_incl_tax": 2200000,
+  "other_outflows": {},
+  "assets_noncash": {"bank_accounts": 600000, "sanchayapatra": 800000, "gold": 200000, "furniture_electronics": 700000},
+  "liabilities": {"credit_card": 100000},
+  "cash_in_hand": null
+}

@@ -1,0 +1,9 @@
+{
+  "gross_salary": 1800000,
+  "other_taxable_income": {"sanchayapatra_profit": 40000, "bank_interest": 2000},
+  "part2_donations": 10000,
+  "allowable_investment": 300000,
+  "exempt_income": {"freelancing_ites": 1200000},
+  "tds": {"salary": 100000, "sanchayapatra": 2000, "bank": 300},
+  "refund_adjustment": 0
+}

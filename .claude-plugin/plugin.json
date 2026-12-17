@@ -1,0 +1,12 @@
+{
+  "name": "bd-income-tax",
+  "version": "1.0.0",
+  "description": "Bangladesh individual income tax e-return (NBR etaxnbr.gov.bd) skill: document analysis, transaction answer sheet, tax/rebate/wealth reconciliation, and guided page-by-page portal filling with the taxpayer in control. AY 2026-27 rules.",
+  "author": {
+    "name": "pyshawon",
+    "url": "https://github.com/pyshawon"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/pyshawon/bd-income-tax-skill",
+  "keywords": ["bangladesh", "income-tax", "nbr", "e-return", "etaxnbr", "it-10b", "sanchayapatra", "freelancer", "ites", "tax-rebate"]
+}

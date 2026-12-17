@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "bd-income-tax",
+  "owner": { "name": "pyshawon" },
+  "metadata": {
+    "description": "Bangladesh individual income tax e-return skill for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "bd-income-tax",
+      "source": "./",
+      "description": "Prepare and file a Bangladesh individual income tax e-return with Claude: analysis, reconciliation and guided portal filling (AY 2026-27).",
+      "category": "productivity",
+      "keywords": ["bangladesh", "income-tax", "nbr", "e-return"]
+    }
+  ]
+}
