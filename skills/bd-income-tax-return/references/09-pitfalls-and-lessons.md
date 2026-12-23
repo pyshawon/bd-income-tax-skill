@@ -22,3 +22,4 @@
 | 18 | Long session lost context | Keep a running notes file of facts, answers and decisions |
 | 19 | Over-asking | Batch questions in one table; give a sensible default ("unless you say otherwise I'll assume…") |
 | 20 | Reading old-year rules | Verify every rule against this tax year's sources |
+| 21 | Balance-tax challan generated under **section 86** (salary) instead of **173** (tax paid with return). Ledger → Tax Paid with Return rejects it: "Invalid section: 86" | When paying through the A-challan system, a bank or MFS, choose *tax paid with return / s.173*. If it already happened, the taxpayer can claim the challan under Claim Source Tax → Salary (Others), s.86, depositor "Self". This brings Net Payable to 0, but salary TDS then exceeds the employer certificate, so keep the challan PDF. The alternatives are paying again under s.173 and adjusting the first payment later, or asking the circle for a correction |

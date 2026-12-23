@@ -72,6 +72,7 @@ The summary shows:
 - Error "Payment through Sonali Gateway is not available right now": the gateway is down (common in the December rush, evenings and weekends). Options:
   1. Retry during bank hours (Sun–Thu, about 10:00–16:00).
   2. Pay an e-challan separately (Automated Challan System, or a Sonali Bank branch). Then record the challan in Ledger → **Tax Paid with Return (73)**. Net Payable becomes 0.
+- Ledger → **Tax Paid with Return (173)** asks only for the challan number. It fetches the rest and **accepts only section-173 challans**. A challan issued under s.86 is rejected with "Invalid section: 86" (see pitfall 21).
 - **Never click "Proceed to online return" while Net Payable > 0** unless the taxpayer explicitly decides to.
 
 ## Submission (taxpayer only)

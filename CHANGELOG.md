@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 — 2026-12-23
+- Payment: the Ledger's Tax Paid with Return (173) accepts only s.173 challans. Added the s.86 challan workaround (pitfall 21).
+
 ## 1.0.0 — 2026-12-17
 - First release for tax year 2026-27 (income year 2025-26).
 - Workflow: intake → bank analysis → answer sheet → computation → portal → ledger → records.
