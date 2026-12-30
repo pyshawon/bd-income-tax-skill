@@ -36,9 +36,10 @@ General behaviour:
 |---|---|
 | Location of main source of income | Dhaka North / **Dhaka South** / Chattogram / Other City Corp / Other area (sets minimum tax) |
 | Special benefit boxes | Only if applicable |
-| Claim tax rebate for investment? | Yes if any rebate investment |
+| Claim tax rebate for investment? | Yes if any rebate investment. It may be pre-selected Yes; switching to No shows "This Action will Remove All Your Rebate Data". Harmless on a new return |
 | Donation under 6th Schedule Part-2? | **Yes** for As-Sunnah or another listed institution |
-| IT-10B: Gross wealth over Tk 40 lakh / motor car / offshore property / shareholder director / house property | Answer truthfully |
+| IT-10B: Gross wealth over **Tk 50,00,000** / motor car / offshore property / shareholder director / house property | Answer truthfully. "Gross wealth over 50 lakh" may be pre-selected Yes |
+| "IT10B may not be mandatory. Still want to submit?" | Appears when all are No. Yes = file the asset statement voluntarily (see rules §9) |
 
 ## Income → Income from Employment
 
@@ -90,6 +91,8 @@ The Tax & Payment page then shows "Donation (6th Schedule): −amount", subtract
 
 ## Expenditure
 
+If IT-10B is not mandatory, the page first asks "IT10BB is not mandatory for you. Still want to submit?". Answer Yes if you are filing IT-10B, since the living expense feeds its reconciliation.
+
 Expandable lines (click the ⊕ icon to open sub-lines):
 
 | Line | Sub-lines |
@@ -136,14 +139,15 @@ Expandable lines (click the ⊕ icon to open sub-lines):
 - Sources of Fund:
   - income shown (auto, net of Part-2 donation)
   - exempt income (auto)
-  - **Other Receipts** (particulars, reference, amount: e.g. insurance claim, cashback)
-- Net wealth of previous income year (auto from import; check it against last year's return).
+  - **Other Receipts** (particulars, reference, amount: e.g. gift received from a spouse or parent with the donor's TIN in the reference, insurance claim, cashback)
+- Net wealth of previous income year (auto from import; check it against last year's return). For a **first-time filer** the field is editable: enter the 30 June balances of the previous year (from the statement opening balances).
 - **Summary → Difference must be 0.** Set cash in hand last, so that it does.
 
 ## Tax & Payment
 
 - Shows total income, tax computation, rebate, minimum tax, source tax breakdown (Salary iBAS++/Others, Bank, Saving Certificate…), AIT, tax paid with return, refund adjustment, and **Net Payable**.
 - Source tax from the financial-assets page appears automatically. Salary TDS appears only after it is claimed in the **eReturn Ledger** (see `07-ledger-and-payment.md`).
+- When TDS exceeds the tax (e.g. a zero-tax return with bank-interest TDS), the page shows **Refundable**. Claim it next year via Ledger → Adjustment of Tax Refund.
 - Buttons:
   - **Update Tax Payment Status** (opens the Ledger)
   - Save / Reset Calculation
@@ -154,3 +158,7 @@ Expandable lines (click the ⊕ icon to open sub-lines):
 
 A full IT-11GA preview. "Serial No. of Return Register" is blank until submission, which
 is a useful check that nothing has been submitted yet.
+
+- The bottom of the page has a **Submit Return** button: **taxpayer only**.
+- The printed IT-10BB groups lines differently from the entry page (home-support under Utility; "any other" under Festival & Special). The totals are unchanged.
+- TIN and date of birth render as digit boxes, so text extraction shows them blank. Check with a screenshot.
